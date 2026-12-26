@@ -12,7 +12,8 @@ node_modules: package.json
 	touch $@
 
 images/icon_base64.svg:
-	@cat images/icon.svg | sed "s!IndieFlower\.ttf!data:font/ttf;base64,$(shell base64 images/IndieFlower.ttf)!" > images/icon_base64.svg
+	rm -f $@
+	@cat images/icon.svg | sed "s!IndieFlower\.ttf!data:font/ttf;base64,$(shell cat images/IndieFlower.ttf | base64)!" > images/icon_base64.svg
 
 .PHONY: clean
 clean:

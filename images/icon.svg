@@ -17,6 +17,13 @@
     </linearGradient>
   </defs>
   <rect x="16" y="16" rx="16" ry="16" width="96" height="96" fill="url(#grad)"/>
-  <text x="64" y="87" fill="#fff" font-size="96px" font-family="Indie Flower"
-        text-anchor="middle">X</text>
+
+  <!-- <text x="64" y="87" fill="#fff" font-size="96px" font-family="Indie Flower"
+        text-anchor="middle">X</text> -->
+
+  <!-- Letra X arriba a la izquierda -->
+  <text x="45" y="77" fill="#fff" font-size="96px" font-family="Indie Flower" text-anchor="middle">X</text>
+
+  <!-- Letra T abajo a la derecha -->
+  <text x="78" y="104" fill="#fff" font-size="80px" font-family="Indie Flower" text-anchor="middle">T</text>
 </svg>
